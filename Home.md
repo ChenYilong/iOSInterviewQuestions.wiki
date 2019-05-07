@@ -1,5 +1,7 @@
-Welcome to the iOSInterviewQuestions wiki!
 
+<p align="center">
+<a href="https://github.com/ChenYilong/iOSInterviewQuestions/wiki.atom"><img src="https://img.shields.io/badge/RSS feed (full text feed)-订阅-yellow.svg"></a>
+</p>
 
 ## iOS面试题集锦（附答案）
 
